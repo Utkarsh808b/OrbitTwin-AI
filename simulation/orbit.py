@@ -18,6 +18,8 @@ GROUND_STATIONS: dict[str, tuple[float, float]] = {
     "Svalbard (KSAT)": (78.230, 15.390),
     "Kourou (ESA)": (5.251, -52.804),
     "Goldstone (NASA)": (35.426, -116.890),
+    "Hartebeesthoek (SANSA)": (-25.887, 27.685),
+    "Canberra (CDSCC)": (-35.401, 148.982),
 }
 
 
