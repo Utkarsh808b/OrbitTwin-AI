@@ -7,9 +7,9 @@ import pandas as pd
 from simulation.orbit import GROUND_STATIONS, compute_station_elevation_deg
 
 DATA_BUFFER_CAPACITY_MB = 512.0
-PAYLOAD_DATA_RATE_MB_MIN = 0.8
-DOWNLINK_RATE_MB_MIN = 4.5
-INITIAL_BUFFER_MB = 40.0
+PAYLOAD_DATA_RATE_MB_MIN = 0.28
+DOWNLINK_RATE_MB_MIN = 8.0
+INITIAL_BUFFER_MB = 25.0
 
 
 def apply_comms_model(
